@@ -1,0 +1,35 @@
+{
+  "assignment_id": "replace-with-assignment-id",
+  "tests": [
+    {
+      "id": "T01",
+      "name": "Normal operation",
+      "initial_conditions": [],
+      "input_events": [],
+      "expected_outputs": {},
+      "observed_outputs": {},
+      "status": "not_run",
+      "evidence": ""
+    },
+    {
+      "id": "T02",
+      "name": "Stop/reset behavior",
+      "initial_conditions": [],
+      "input_events": [],
+      "expected_outputs": {},
+      "observed_outputs": {},
+      "status": "not_run",
+      "evidence": ""
+    },
+    {
+      "id": "T03",
+      "name": "Interlock / conflicting requests",
+      "initial_conditions": [],
+      "input_events": [],
+      "expected_outputs": {},
+      "observed_outputs": {},
+      "status": "not_run",
+      "evidence": ""
+    }
+  ]
+}
