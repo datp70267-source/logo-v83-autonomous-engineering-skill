@@ -1,0 +1,5 @@
+kind,address,signal_name,physical_contact_or_device,logical_active_state,behavior,active_condition,interlock_or_notes,source
+input,I1,,,,,,, 
+input,I2,,,,,,, 
+output,Q1,,,,,,, 
+output,Q2,,,,,,, 
